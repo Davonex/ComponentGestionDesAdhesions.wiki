@@ -52,7 +52,3 @@ masonry-4
 See an example of masonry-3 on https://cassiopeia.joomla.com/sample-layouts/mansory-layout
 
 I am not too sure about the use of columns-X because there is now an Option #Columns (which was not there initially in the first drafts of J4)
-
-
-## Niveau 
-Lien FFESSM : https://l.ffessm.fr/c.asp?id=062553_D5EC46
