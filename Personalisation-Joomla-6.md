@@ -11,6 +11,10 @@ page_type : article
 
 Faire apparaitre les sous menu : [offcanvas-metismenu.php](https://gist.github.com/drmenzelit/152a1954d73bcbe126194965e43c97f4)] (https://gist.github.com/drmenzelit/152a1954d73bcbe126194965e43c97f4)
 
+Ajouter dans le template
+<img width="362" height="129" alt="image" src="https://github.com/user-attachments/assets/4eb4b0f0-c66d-4cac-a61b-3bc5ee27c9f9" />
+
+
 ## module 
 
 * telecharger  sur Template Plazza : [Carousel Banner](https://templateplazza.com/joomla-extensions/carousel-banner).
