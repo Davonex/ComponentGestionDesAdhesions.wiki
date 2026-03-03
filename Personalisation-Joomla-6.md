@@ -7,6 +7,10 @@ page_type : article
 
 # Carousel
 
+## Menu et Sous menu 
+
+Faire apparaitre les sous menu : [offcanvas-metismenu.php](https://gist.github.com/drmenzelit/152a1954d73bcbe126194965e43c97f4)] (https://gist.github.com/drmenzelit/152a1954d73bcbe126194965e43c97f4)
+
 ## module 
 
 * telecharger  sur Template Plazza : [Carousel Banner](https://templateplazza.com/joomla-extensions/carousel-banner).
