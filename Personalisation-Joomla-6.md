@@ -20,11 +20,6 @@ Le menu apparait ainsi maintenant
 
 # Carousel
 
-
-
-
-
-
 ## module 
 
 * telecharger  sur Template Plazza : [Carousel Banner](https://templateplazza.com/joomla-extensions/carousel-banner).
@@ -44,6 +39,25 @@ Le menu apparait ainsi maintenant
     * Assignation de menus->**Sélection du menu**-> Home  (Ou plus).
 
  
+# Loggin Modal
+
+Suivre la doc de Web-eau : [Modal login ](https://web-eau.net/en/development/joomla-overrides/modal-login)
+et ajouter 2 fichiers dans le template  
+1. **/html/mod_login/modal-content_logout.php**
+```PHP
+<?php
+
+defined('_JEXEC') or die;
+```
+2. **/html/mod_login/modal-opener_logout.php**
+```PHP
+<?php
+
+defined('_JEXEC') or die;
+```
+
+Car: il faut ajouter les layouts *_logout manquants dans l'override : Joomla 5 les cherche quand l’utilisateur est connecté, sinon il retombe sur [default.php](d’où le formulaire en bas de page).
+
 
 # Article
 
