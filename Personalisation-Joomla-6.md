@@ -3,11 +3,7 @@ title : Joomla Conf
 page_type : article
 ---
 
-
-
-# Carousel
-
-## Menu et Sous menu 
+# Menu et Sous menu 
 
 Faire apparaitre les sous menu : [offcanvas-metismenu.php](https://gist.github.com/drmenzelit/152a1954d73bcbe126194965e43c97f4)] (https://gist.github.com/drmenzelit/152a1954d73bcbe126194965e43c97f4)
 
@@ -19,6 +15,12 @@ Faire apparaitre les sous menu : [offcanvas-metismenu.php](https://gist.github.c
 
 Le menu apparait ainsi maintenant  
 <img width="363" height="109" alt="image" src="https://github.com/user-attachments/assets/cdb6312d-9ec0-4f51-a058-6b6d2e5c5bb8" />
+
+
+
+# Carousel
+
+
 
 
 
