@@ -1,6 +1,6 @@
 ---
-title : Joomla Conf
-page_type : article
+title: Joomla Conf
+page_type: article
 ---
 
 # extension Auth cookies
