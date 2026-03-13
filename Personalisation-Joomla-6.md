@@ -3,6 +3,10 @@ title : Joomla Conf
 page_type : article
 ---
 
+# extension Auth cookies
+
+[System - n3t Cookie Consent](https://n3t-cookie-consent.readthedocs.io/en/latest/settings/setup/)
+
 # Menu et Sous menu 
 
 Faire apparaitre les sous menu : [offcanvas-metismenu.php](https://gist.github.com/drmenzelit/152a1954d73bcbe126194965e43c97f4)  
