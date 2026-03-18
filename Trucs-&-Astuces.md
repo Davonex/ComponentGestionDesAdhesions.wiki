@@ -1,11 +1,3 @@
----
-title : tips
-page_type : article
----
-
-
-
-
 # Bootstrap
 
 ## remseigner les champs du formulaire modal (myModal)
@@ -82,3 +74,6 @@ Source : [Displaying User Messages in Joomla: A Comprehensive Guide](https://dig
 
     echo new JsonResponse(['exists' => $exists]);
 ```
+
+
+
