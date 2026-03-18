@@ -1,6 +1,17 @@
 # Modale
 
-## 1. Créer le bouton qui ouvre la modal : voir doc bootstrap [modal](https://getbootstrap.com/docs/5.2/components/modal/#varying-modal-content)
+## 1. créer le module avec les données source pour renseigner votre formulaire modale
+````HTML
+<div id="souscription_<?= $item->id_campagne ?>" >
+  <span data-bs name="titre"><?= $item->titre; ?></span>  <!-- pour la variable titre-->
+  <span class="hidden" data-bs name="id_type"><?= $item->id_type; ?></span>  <!-- pour la variable id_type caché-->
+  ...
+  ...
+</div>
+```
+
+
+## 2. Créer le bouton qui ouvre la modal : voir doc bootstrap [modal](https://getbootstrap.com/docs/5.2/components/modal/#varying-modal-content)
 ``` HTML
  <a href="#" class="btn btn-success btn-sm" type="button"
           data-bs-id_souscription="souscription_<?= $item->id_campagne ?>" 
@@ -13,7 +24,7 @@
         </a> 
 ```
 
-## 2.Créer le code de la fenêtre
+## 3.Créer le code de la fenêtre
 code type   
 ```HTML
 <div class="modal fade" id="modalSign" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
@@ -35,7 +46,7 @@ code type
 </div>
 ```
 
-## 3. setter le listner afin de d'executer automatiquemet la fonction JS OpenModal
+## 4. setter le listner afin de d'executer automatiquemet la fonction JS OpenModal
 ``` JS
  /**
  * LstModal 
