@@ -34,3 +34,15 @@ code type
   </div>
 </div>
 ```
+
+## 3. setter le listner afin de d'executer automatiquemet la fonction JS OpenModal
+```
+ /**
+     * LstModal 
+     * 
+     *  * @param  {string} elementModal l'id de la fenêtre qui s'ouvre
+     *  * @param  {string} StrModule  chaine de caractère qui permet de trouver les data pour remplir le formulaire modale 
+     *      data-bs-id_[StrModule  ] = "id_5"
+     */
+LstModal("modalSign", "souscription")
+```
