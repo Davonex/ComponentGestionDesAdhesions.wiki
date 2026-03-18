@@ -24,7 +24,22 @@
         </a> 
 ```
 
-## 3.Créer le code de la fenêtre
+
+
+## 3. setter le listner afin de d'executer automatiquemet la fonction JS OpenModal
+``` JS
+ /**
+ * LstModal 
+ * 
+ *  * @param  {string} elementModal l'id de la fenêtre qui s'ouvre
+ *  * @param  {string} StrModule  chaine de caractère qui permet de trouver les data pour remplir le formulaire modale 
+ *      data-bs-id_[StrModule  ] = "id_5"
+ */
+LstModal("modalSign", "souscription")
+```
+
+
+## 4.Enfin Créer le code de la fenêtre
 code type   
 ```HTML
 <div class="modal fade" id="modalSign" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
@@ -44,16 +59,4 @@ code type
     </div>
   </div>
 </div>
-```
-
-## 4. setter le listner afin de d'executer automatiquemet la fonction JS OpenModal
-``` JS
- /**
- * LstModal 
- * 
- *  * @param  {string} elementModal l'id de la fenêtre qui s'ouvre
- *  * @param  {string} StrModule  chaine de caractère qui permet de trouver les data pour remplir le formulaire modale 
- *      data-bs-id_[StrModule  ] = "id_5"
- */
-LstModal("modalSign", "souscription")
 ```
