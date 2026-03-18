@@ -1,6 +1,6 @@
 # Modale
 
-## 1.Creer la button qui ouvre la modal : voir doc bootstrap [modal](https://getbootstrap.com/docs/5.2/components/modal/#varying-modal-content)
+## 1. Créer le bouton qui ouvre la modal : voir doc bootstrap [modal](https://getbootstrap.com/docs/5.2/components/modal/#varying-modal-content)
 ``` HTML
  <a href="#" class="btn btn-success btn-sm" type="button"
           data-bs-id_souscription="souscription_<?= $item->id_campagne ?>" 
@@ -13,7 +13,7 @@
         </a> 
 ```
 
-## 2.Creer le code de la fenetre
+## 2.Créer le code de la fenêtre
 code type   
 ```HTML
 <div class="modal fade" id="modalSign" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
