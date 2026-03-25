@@ -1,6 +1,6 @@
 # Bootstrap
 
-## remseigner les champs du formulaire modal (myModal)
+## Renseigner les champs du formulaire modal (myModal)
 
 * mettre l'attibut ```data-bs``` sur le tag que tu souhaites avoir dans ton Form Modal
 
@@ -35,6 +35,30 @@ liste des paramètres :
 ```
 
 Source : media\system\js\messages.js
+
+## Chargement des JS
+
+Avec le paramètre _defer_, Le navigateur télécharge le script en parallèle du parsing HTML, mais n'exécute le script qu'après que tout le DOM est construit — juste avant l'événement DOMContentLoaded.
+
+```XML
+{
+      "name": "datatables",
+      "type": "script",
+      "uri": "com_gdadhesions/js/datatables.min.js",
+      "attributes": { "defer": true }
+    }
+```
+
+Attention : si vous initialisez DataTables dans un script chargé sans _defer_, ce script pourrait s'exécuter avant que DataTables soit chargé. Dans ce cas, il faut soit ajouter _defer _sur les deux, soit déclarer une dépendance dans _joomla.asset.json_
+
+```XML
+{
+  "name": "com_gdadhesions.campagne",
+  "type": "script",
+  "uri": "com_gdadhesions/campagne.js",
+  "dependencies": ["datatables"]
+}
+```
 
 ##
 
