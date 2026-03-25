@@ -36,6 +36,8 @@ liste des paramètres :
 
 Source : media\system\js\messages.js
 
+# Web Asset Manager.
+
 ## Chargement des JS
 
 Avec le paramètre _defer_, Le navigateur télécharge le script en parallèle du parsing HTML, mais n'exécute le script qu'après que tout le DOM est construit — juste avant l'événement DOMContentLoaded.
