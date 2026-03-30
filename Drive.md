@@ -1,17 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html contenteditable="false"><head><style>
-a {
-    text-decoration: none;
-    color: #464feb;
-}
-tr th, tr td {
-    border: 1px solid #e6e6e6;
-}
-tr th {
-    background-color: #f5f5f5;
-}
-</style></head><body><div style="font-family:'Segoe UI';font-size:14px;font-style:normal;font-weight:400;line-height:20px"><p>Voici <strong>les étapes détaillées sur Mac</strong> pour faire apparaître <strong>les Drives partagés (Shared Drives)</strong> dans <strong>Google Drive for Desktop</strong>, afin de pouvoir copier / modifier les fichiers directement depuis ton Finder.</p>
+<!--StartFragment--><html contenteditable="false"><head></head><body><div style="font-family:'Segoe UI';font-size:14px;font-style:normal;font-weight:400;line-height:20px"><p>Voici <strong>les étapes détaillées sur Mac</strong> pour faire apparaître <strong>les Drives partagés (Shared Drives)</strong> dans <strong>Google Drive for Desktop</strong>, afin de pouvoir copier / modifier les fichiers directement depuis ton Finder.</p>
 <blockquote>
 <p>✅ Ces étapes sont basées sur les solutions documentées :<br>
 — Ajouter un dossier partagé à <em>Mon Drive</em> pour qu’il se synchronise<br>
