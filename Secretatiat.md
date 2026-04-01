@@ -1,33 +1,15 @@
 ```mermaid
-erDiagram
-    users {
-        int id PK
-        string name
-        string username
-        string email
-    }
+---
+config:
+  look: handDrawn
+---
+sequenceDiagram
+Actor A as Membre du Bureau
+Participant F as FrontEnd
+Participant BL as Layout
+Participant BC as Conector
+Participant BM as Model
+participant DB@{ "type": "database", "alias": "DB" }
 
-    ORDER {
-        int id PK
-        date createdAt
-        int userId FK
-    }
-
-    ORDER_ITEM {
-        int id PK
-        int orderId FK
-        int productId FK
-        int quantity
-    }
-
-    PRODUCT {
-        int id PK
-        string name
-        float price
-    }
-
-    USER ||--o{ ORDER : "possède"
-    ORDER ||--o{ ORDER_ITEM : "contient"
-    PRODUCT ||--o{ ORDER_ITEM : "listé dans"
-
+A->> F: default.php
 ```
