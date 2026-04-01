@@ -1,8 +1,3 @@
----
-title: Joomla Conf
-page_type: article
----
-
 # extension Auth cookies
 
 [System - n3t Cookie Consent](https://n3t-cookie-consent.readthedocs.io/en/latest/settings/setup/)
