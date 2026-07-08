@@ -43,7 +43,7 @@ flowchart TD
   C --> D[Update users + gda_souscriptions + gda_profils]
   D --> E[transactionCommit]
   E --> F[Container.get NotificationMailService]
-  F --> G[sendFinalizationEmail(idProfil,idCampagne)]
+  F --> G["sendFinalizationEmail(idProfil,idCampagne)"]
   G --> H[getFinalizationMailData]
   G --> I[renderTemplateOrFallback HTML]
   G --> J[renderTemplateOrFallback TEXT]
