@@ -5,3 +5,5 @@
 [demos](https://fiduswriter.github.io/simple-datatables/demos/)
 
 [docs](https://fiduswriter.github.io/simple-datatables/documentation/)
+
+# QR Code
